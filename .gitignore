@@ -1,0 +1,27 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Salida de TFLite
+tflite_out/
+
+# Modelos y pesos
+models/
+saved_model/
+checkpoints/
+weights/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pb
+*.keras
